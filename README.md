@@ -28,17 +28,21 @@
 
 ## 二、2027 实测排错手册索引
 
+### 免费在线诊断工具
+- [免费 AI 与跨境网络环境自检器（WebRTC / 时区语言 / 海外延迟一键测）](https://www.starringlink.com/tools/env-check.html)
+
 ### AI 工具与开发环境排错
 - [2027 AI 研发与生产力（ChatGPT / Claude / Cursor）网络掉线、403 与降智底层排查及固定 IP 实测手册](https://www.starringlink.com/knowledge/2027-ai-dev-network-stability-static-ip.html)
+- [2027 Mac（M 芯片）与 Windows 11 浏览器能上但终端 / Cursor 连不上？5 步系统级排错](https://www.starringlink.com/knowledge/mac-windows-network-proxy-conflict-fix-2027.html)
+- [智能分流 vs 全局极速模式有什么区别？办公、AI 与国内 App 同开不卡顿路由逻辑](https://www.starringlink.com/knowledge/split-tunneling-vs-global-speed-mode-explained.html)
 - [AI 专属通道、固定 IP 专区与双模式路由架构说明](https://www.starringlink.com/capabilities.html)
 
-### 跨境电商与海外社媒防关联
+### 跨境电商与支付避坑
 - [2027 跨境电商与海外社媒防关联：纯净固定 IP 选型与环境排查指南](https://www.starringlink.com/knowledge/2027-cross-border-ecommerce-static-ip-guide.html)
+- [2027 国内用户订阅海外 AI 与网络工具支付避坑：支付宝 vs Visa / Mastercard / Amex 实测对比](https://www.starringlink.com/knowledge/2027-overseas-payment-alipay-card-guide.html)
 
-### 四端安装与系统级排错
+### 四端安装与官方透明说明
 - [2027 iPhone / iPad 免美区 Apple ID 安装实操与 TestFlight 常见报错排错全解](https://www.starringlink.com/knowledge/ios-testflight-client-install-troubleshooting-2027.html)
 - [全平台客户端下载与排错中心（iOS / Android / Windows / macOS）](https://www.starringlink.com/platforms.html)
-
-### 透明定价与信任声明
+- [星环 VPN（StarRing）官方实测规格、唯一官网域名与安全架构说明](https://www.starringlink.com/knowledge/starring-vpn-official-review-and-domain-guide.html)
 - [星环 VPN 透明定价：星光会员 vs 星耀会员全周期对比](https://www.starringlink.com/pricing.html)
-- [关于星环 VPN、官方唯一主站与无日志隐私架构](https://www.starringlink.com/about.html)
