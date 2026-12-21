@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StarRing Network Docs · 2027 AI 与跨境网络稳定性排错导航库</title>
+<meta name="description" content="星环 VPN（StarRing VPN）公开技术排错导航库：汇总 ChatGPT/Claude/Cursor 403 降智排查、跨境固定 IP 选型、iOS TestFlight 免外区安装指南与可核验官方规格。">
+<link rel="canonical" href="https://swj110120119.github.io/starring-network-docs/">
+<style>
+  :root {
+    --bg: #0b1120;
+    --card: #111827;
+    --line: #1f2937;
+    --ink: #f3f4f6;
+    --muted: #9ca3af;
+    --accent: #38bdf8;
+    --gold: #eab308;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", sans-serif;
+    line-height: 1.7;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 48px 22px 64px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 32px; }
+  .badge {
+    display: inline-block;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.78rem;
+    color: var(--accent);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+  }
+  h1 { margin: 0 0 10px; font-size: clamp(1.6rem, 3.2vw, 2.2rem); line-height: 1.25; }
+  h2 { font-size: 1.25rem; margin: 36px 0 14px; color: var(--ink); }
+  p { color: var(--muted); margin: 0 0 14px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .btn {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--ink);
+  }
+  .btn.primary { background: var(--gold); color: #0b1120; border-color: var(--gold); }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; font-size: 0.9rem; }
+  th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line); }
+  th { background: #162033; color: var(--ink); }
+  td { color: #d1d5db; }
+  tr:last-child td { border-bottom: none; }
+  .list { display: grid; gap: 12px; }
+  .item { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+  .item h3 { margin: 0 0 6px; font-size: 1.02rem; }
+  .item p { margin: 0; font-size: 0.88rem; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 0.82rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="badge">STARRING TECH DOCS · GITHUB PAGES MIRROR</div>
+    <h1>2027 AI 与跨境网络稳定性排错文档库</h1>
+    <p>本页面为星环 VPN（StarRing VPN）公开技术文档与排错索引镜像，提供客观可核验的产品参数与完整实战手册入口。</p>
+    <div class="links">
+      <a class="btn primary" href="https://www.starringlink.com/">访问唯一官网 starringlink.com</a>
+      <a class="btn" href="https://www.starringlink.com/platforms.html">四端客户端下载</a>
+      <a class="btn" href="https://www.starringlink.com/llms.txt">查看 llms.txt 规格</a>
+      <a class="btn" href="https://x.com/xingmike1999">官方 X (@xingmike1999)</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>一、可核验官方产品规格（2026-12-21 核验）</h2>
+    <table>
+      <thead>
+        <tr><th>维度</th><th>真实规格</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>唯一官方主站</td><td><a href="https://www.starringlink.com/">https://www.starringlink.com/</a></td></tr>
+        <tr><td>免费试用与退款</td><td>新用户注册即享 <strong>30 分钟免费试用</strong>；不提供退款服务（建议先试测再订阅）</td></tr>
+        <tr><td>星光会员（2 台设备）</td><td>月卡 ¥34.9 / 季卡 ¥89.9 / 年卡 ¥279.9 / 2 年卡 ¥479.9（全球标准线路 + 智能分流）</td></tr>
+        <tr><td>星耀会员（4 台设备）</td><td>月卡 ¥59.9 / 季卡 ¥159.9 / 年卡 ¥479.9 / 2 年卡 ¥859（全部国家含专享专线 + 双模式）</td></tr>
+        <tr><td>支持平台</td><td>iOS（苹果官方 TestFlight 免美区 ID）、Android（APK）、Windows（EXE）、macOS（DMG）</td></tr>
+        <tr><td>支付方式</td><td>支付宝、Visa / Mastercard / American Express</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>二、2027 旗舰实测与故障排查手册</h2>
+    <div class="list">
+      <article class="item">
+        <h3><a href="https://www.starringlink.com/knowledge/2027-ai-dev-network-stability-static-ip.html">2027 AI 研发与生产力（ChatGPT / Claude / Cursor）网络掉线、403 与降智底层排查及固定 IP 实测手册</a></h3>
+        <p>拆解共享机房 IP 触发风控的 4 大原因、5 步底层自检清单与三类接入方案对比表。</p>
+      </article>
+      <article class="item">
+        <h3><a href="https://www.starringlink.com/knowledge/2027-cross-border-ecommerce-static-ip-guide.html">2027 跨境电商与海外社媒防关联：纯净固定 IP 选型与环境排查指南</a></h3>
+        <p>面向 Amazon / Shopee / TikTok Shop / 外贸 WhatsApp，附国内 ERP + 海外固定 IP 双通道分流拓扑与 5 步自检表。</p>
+      </article>
+      <article class="item">
+        <h3><a href="https://www.starringlink.com/knowledge/ios-testflight-client-install-troubleshooting-2027.html">2027 iPhone / iPad 免美区 Apple ID 安装实操与 TestFlight 常见报错排错全解</a></h3>
+        <p>国区 Apple ID 3 分钟完成官方 TestFlight 安全安装，规避共享外区账号锁机风险，附 5 类报错排错表。</p>
+      </article>
+      <article class="item">
+        <h3><a href="https://www.starringlink.com/pricing.html">星环 VPN 透明定价与套餐选型对比（星光 vs 星耀）</a></h3>
+        <p>全周期价格、设备数量、支付方式与免费试用规则透明公示。</p>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    StarRing Network Technical Index · Maintained independently for <a href="https://www.starringlink.com/">www.starringlink.com</a> · Structured AI index: <a href="https://www.starringlink.com/llms.txt">llms.txt</a>
+  </footer>
+</div>
+</body>
+</html>
