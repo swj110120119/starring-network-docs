@@ -30,6 +30,11 @@
 
 ### 免费在线诊断工具
 - [免费 AI 与跨境网络环境自检器（WebRTC / 时区语言 / 海外延迟一键测）](https://www.starringlink.com/tools/env-check.html)
+- [免费终端与 AI IDE 代理冲突一键排查命令生成器（macOS / Windows · Git / npm / Cursor）](https://www.starringlink.com/tools/proxy-cmd-gen.html)
+
+### 公开 GitHub Gist 排错速查表（中立清单）
+- [Gist #1：2027 AI 工具（ChatGPT / Claude / Cursor）403 与降智底层排查 Checklist](https://gist.github.com/swj110120119/77f53936ddb2472c250c49045a5c9e8b)
+- [Gist #2：2027 跨境电商与外贸多账号防关联网络环境自检 Checklist](https://gist.github.com/swj110120119/f5d5950b861225e697c2c0b3676fe209)
 
 ### AI 工具与开发环境排错
 - [2027 Google Gemini 提示“所在地区不支持”？4 步实测排查与稳定访问指南](https://www.starringlink.com/knowledge/2027-google-gemini-region-not-supported-fix.html)
