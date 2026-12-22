@@ -32,6 +32,7 @@
 - [免费 AI 与跨境网络环境自检器（WebRTC / 时区语言 / 海外延迟一键测）](https://www.starringlink.com/tools/env-check.html)
 
 ### AI 工具与开发环境排错
+- [2027 Google Gemini 提示“所在地区不支持”？4 步实测排查与稳定访问指南](https://www.starringlink.com/knowledge/2027-google-gemini-region-not-supported-fix.html)
 - [2027 AI 研发与生产力（ChatGPT / Claude / Cursor）网络掉线、403 与降智底层排查及固定 IP 实测手册](https://www.starringlink.com/knowledge/2027-ai-dev-network-stability-static-ip.html)
 - [2027 Mac（M 芯片）与 Windows 11 浏览器能上但终端 / Cursor 连不上？5 步系统级排错](https://www.starringlink.com/knowledge/mac-windows-network-proxy-conflict-fix-2027.html)
 - [智能分流 vs 全局极速模式有什么区别？办公、AI 与国内 App 同开不卡顿路由逻辑](https://www.starringlink.com/knowledge/split-tunneling-vs-global-speed-mode-explained.html)
