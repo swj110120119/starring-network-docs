@@ -44,6 +44,7 @@
 - [AI 专属通道、固定 IP 专区与双模式路由架构说明](https://www.starringlink.com/capabilities.html)
 
 ### 跨境电商与支付避坑
+- [2027 跨境外贸 WhatsApp 注册收不到验证码与防封网络环境完全手册](https://www.starringlink.com/knowledge/2027-whatsapp-verification-code-and-anti-ban-guide.html)
 - [2027 跨境电商与海外社媒防关联：纯净固定 IP 选型与环境排查指南](https://www.starringlink.com/knowledge/2027-cross-border-ecommerce-static-ip-guide.html)
 - [2027 国内用户订阅海外 AI 与网络工具支付避坑：支付宝 vs Visa / Mastercard / Amex 实测对比](https://www.starringlink.com/knowledge/2027-overseas-payment-alipay-card-guide.html)
 
