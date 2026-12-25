@@ -53,7 +53,7 @@
 - [2027 国内用户订阅海外 AI 与网络工具支付避坑：支付宝 vs Visa / Mastercard / Amex 对比指南](https://www.starringlink.com/knowledge/2027-overseas-payment-alipay-card-guide.html)
 
 ### 四端安装与官方透明说明
-- [2027 iPhone / iPad 免美区 Apple ID 安装实操与 TestFlight 常见报错排错全解](https://www.starringlink.com/knowledge/ios-testflight-client-install-troubleshooting-2027.html)
+- [2027 iPhone / iPad 免美区 Apple ID 安装网络客户端与 TestFlight 报错排错指南](https://www.starringlink.com/knowledge/ios-testflight-client-install-troubleshooting-2027.html)（含 Apple 90 天构建有效期更新条件与外部测试人数上限说明）
 - [全平台客户端下载与排错中心（iOS / Android / Windows / macOS）](https://www.starringlink.com/platforms.html)
 - [星环 VPN（StarRing）官方已核验规格、唯一官网域名与安全架构说明](https://www.starringlink.com/knowledge/starring-vpn-official-review-and-domain-guide.html)
 - [星环 VPN 透明定价：星光会员 vs 星耀会员全周期对比](https://www.starringlink.com/pricing.html)
