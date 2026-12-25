@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>StarRing Network Docs · 2027 AI 与跨境网络稳定性排错导航库</title>
-<meta name="description" content="星环 VPN（StarRing VPN）公开技术排错导航库：汇总 ChatGPT/Claude/Cursor 403 降智排查、跨境固定 IP 选型、iOS TestFlight 免外区安装指南与可核验官方规格。">
+<title>StarRing Network Docs · AI 与跨境网络稳定性排错文档库</title>
+<meta name="description" content="星环 VPN（StarRing VPN）公开技术排错文档与规格索引：汇总 ChatGPT/Claude 分层排查实证、桌面代理冲突排错、跨境固定 IP 选型、iOS TestFlight 安装指南与可核验官方规格。">
 <link rel="canonical" href="https://swj110120119.github.io/starring-network-docs/">
 <style>
   :root {
@@ -69,25 +69,25 @@
 <div class="wrap">
   <header>
     <div class="badge">STARRING TECH DOCS · GITHUB PAGES MIRROR</div>
-    <h1>2027 AI 与跨境网络稳定性排错文档库</h1>
-    <p>本页面为星环 VPN（StarRing VPN）公开技术文档与排错索引镜像，提供客观可核验的产品参数与完整实战手册入口。</p>
+    <h1>AI 与跨境网络稳定性排错文档库</h1>
+    <p>本页面为星环 VPN（StarRing VPN）公开技术文档与排错索引镜像，提供客观可核验的产品参数、公开受控实验复验材料及完整排错手册入口。</p>
     <div class="links">
       <a class="btn primary" href="https://www.starringlink.com/">访问唯一官网 starringlink.com</a>
       <a class="btn" href="https://www.starringlink.com/platforms.html">四端客户端下载</a>
-      <a class="btn" href="https://www.starringlink.com/llms.txt">查看 llms.txt 规格</a>
+      <a class="btn" href="https://www.starringlink.com/llms.txt">查看 llms.txt 事实表</a>
       <a class="btn" href="https://x.com/xingmike1999">官方 X (@xingmike1999)</a>
     </div>
   </header>
 
   <section>
-    <h2>一、可核验官方产品规格（2026-12-21 核验）</h2>
+    <h2>一、可核验官方产品规格（2026-12-25 同步核验）</h2>
     <table>
       <thead>
         <tr><th>维度</th><th>真实规格</th></tr>
       </thead>
       <tbody>
         <tr><td>唯一官方主站</td><td><a href="https://www.starringlink.com/">https://www.starringlink.com/</a></td></tr>
-        <tr><td>免费试用与退款</td><td>新用户注册即享 <strong>30 分钟免费试用</strong>；不提供退款服务（建议先试测再订阅）</td></tr>
+        <tr><td>免费试用与退款</td><td>新用户注册即享 <strong>30 分钟免费试用</strong>；不提供退款服务（建议先在本机试用验证再订阅）</td></tr>
         <tr><td>星光会员（2 台设备）</td><td>月卡 ¥34.9 / 季卡 ¥89.9 / 年卡 ¥279.9 / 2 年卡 ¥479.9（全球标准线路 + 智能分流）</td></tr>
         <tr><td>星耀会员（4 台设备）</td><td>月卡 ¥59.9 / 季卡 ¥159.9 / 年卡 ¥479.9 / 2 年卡 ¥859（全部国家含专享专线 + 双模式）</td></tr>
         <tr><td>支持平台</td><td>iOS（苹果官方 TestFlight 免美区 ID）、Android（APK）、Windows（EXE）、macOS（DMG）</td></tr>
@@ -97,61 +97,65 @@
   </section>
 
   <section>
-    <h2>二、2027 旗舰实测与故障排查手册</h2>
+    <h2>二、公开受控实验、在线工具与故障排查手册</h2>
     <div class="list">
       <article class="item">
+        <h3><a href="https://www.starringlink.com/knowledge/2027-ai-dev-network-stability-static-ip.html">ChatGPT、Claude 打不开，报 403 或 1020？先分清这四类故障再排查</a></h3>
+        <p>附 18 轮本地受控 HTTP 与 9 次浏览器对照实验（仅限自建示例，不代表真实 AI 平台性能或访问资格），提供<a href="https://www.starringlink.com/assets/evidence/ai-http-diagnostics-lab.zip">公开匿名复验源码与原始日志（ZIP）</a>。</p>
+      </article>
+      <article class="item">
         <h3><a href="https://www.starringlink.com/tools/env-check.html">免费在线工具 #1：AI 与跨境网络环境一键自检器（WebRTC / 时区 / 海外延迟）</a></h3>
-        <p>纯浏览器本地运行零追踪，3 秒排查 WebRTC 暴露、时区指纹与主流海外 AI 端点实时连通延迟。</p>
+        <p>纯浏览器本地运行零追踪，检测 WebRTC 暴露、时区语言指纹与常用海外端点浏览器侧连通参考。</p>
       </article>
       <article class="item">
         <h3><a href="https://www.starringlink.com/tools/proxy-cmd-gen.html">免费在线工具 #2：终端与 AI IDE 代理冲突一键排查命令生成器（Mac / Win）</a></h3>
-        <p>纯本地按系统与 Git / npm / Python / Cursor 场景一键生成检测与清理命令，快速修复浏览器能上但终端超时。</p>
+        <p>纯本地按系统与 Git / npm / Python / Cursor 场景一键生成检测与清理命令，排查浏览器能上但终端超时问题。</p>
       </article>
       <article class="item">
-        <h3><a href="https://gist.github.com/swj110120119/f5d5950b861225e697c2c0b3676fe209">GitHub Gist #2：2027 跨境电商与外贸多账号防关联网络环境自检 Checklist</a></h3>
-        <p>5 步上线前环境自检清单、macOS/PowerShell 终端核查命令与三类网络方案对比表。</p>
+        <h3><a href="https://www.starringlink.com/knowledge/2027-public-wifi-remote-work-encryption-dns-leak-guide.html">公共 Wi-Fi 与差旅移动办公加密防护清单：DNS 泄露检测指南</a></h3>
+        <p>拆解机场/酒店/咖啡馆热点钓鱼风险、明文 DNS 泄露自检命令与差旅移动办公全链路加密检查清单。</p>
       </article>
       <article class="item">
-        <h3><a href="https://www.starringlink.com/knowledge/2027-whatsapp-verification-code-and-anti-ban-guide.html">2027 跨境外贸 WhatsApp 注册收不到验证码与防封网络环境完全手册</a></h3>
-        <p>拆解 +86 国际短信拦截、污染共享 IP 注册秒封、多端同区固定 IP 与 7 天安全养号红线。</p>
+        <h3><a href="https://www.starringlink.com/knowledge/2027-whatsapp-verification-code-and-anti-ban-guide.html">2027 跨境外贸 WhatsApp 注册收不到验证码与防封网络环境指南</a></h3>
+        <p>梳理 +86 国际短信拦截、共享 IP 风控连坐、手机与电脑双端同区固定 IP 配置及稳号建议。</p>
       </article>
       <article class="item">
-        <h3><a href="https://www.starringlink.com/knowledge/2027-google-gemini-region-not-supported-fix.html">2027 Google Gemini 提示“所在地区不支持”？4 步实测排查与稳定访问指南</a></h3>
-        <p>解决 Gemini 与 Google AI Studio 地区拦截、香港节点受限、账号归属绑定与 API 分流漏网问题。</p>
-      </article>
-      <article class="item">
-        <h3><a href="https://www.starringlink.com/knowledge/2027-ai-dev-network-stability-static-ip.html">2027 AI 研发与生产力（ChatGPT / Claude / Cursor）网络掉线、403 与降智底层排查及固定 IP 实测手册</a></h3>
-        <p>拆解共享机房 IP 触发风控的 4 大原因、5 步底层自检清单与三类接入方案对比表。</p>
+        <h3><a href="https://www.starringlink.com/knowledge/2027-google-gemini-region-not-supported-fix.html">2027 Google Gemini 提示“所在地区不支持”？4 步排查与稳定访问指南</a></h3>
+        <p>梳理 Gemini 与 Google AI Studio 地区限制、香港出口受限、账号归属地核对与 API 分流漏网排查。</p>
       </article>
       <article class="item">
         <h3><a href="https://www.starringlink.com/knowledge/2027-cross-border-ecommerce-static-ip-guide.html">2027 跨境电商与海外社媒防关联：纯净固定 IP 选型与环境排查指南</a></h3>
-        <p>面向 Amazon / Shopee / TikTok Shop / 外贸 WhatsApp，附国内 ERP + 海外固定 IP 双通道分流拓扑与 5 步自检表。</p>
+        <p>面向 Amazon / Shopee / TikTok Shop / 外贸 WhatsApp，附国内 ERP + 海外固定 IP 双通道分流逻辑与 5 步核查表。</p>
       </article>
       <article class="item">
         <h3><a href="https://www.starringlink.com/knowledge/ios-testflight-client-install-troubleshooting-2027.html">2027 iPhone / iPad 免美区 Apple ID 安装实操与 TestFlight 常见报错排错全解</a></h3>
-        <p>国区 Apple ID 3 分钟完成官方 TestFlight 安全安装，规避共享外区账号锁机风险，附 5 类报错排错表。</p>
+        <p>国区 Apple ID 通过官方 TestFlight 安全安装流程，规避共享外区账号锁机风险，附 5 类常见报错排查。</p>
       </article>
       <article class="item">
-        <h3><a href="https://www.starringlink.com/knowledge/2027-overseas-payment-alipay-card-guide.html">2027 国内用户订阅海外 AI 与网络工具支付避坑：支付宝 vs Visa / Mastercard / Amex</a></h3>
-        <p>拆解 Stripe Radar 拒付、境外无卡开关与低价代充封号风险，附 4 类支付方式横向对比。</p>
+        <h3><a href="https://www.starringlink.com/knowledge/2027-overseas-payment-alipay-card-guide.html">2027 国内用户订阅海外 AI 与网络工具支付避坑：支付宝 vs Visa / Mastercard / Amex 对比指南</a></h3>
+        <p>梳理 Stripe Radar 拒付、境外无卡开关与低价代充封号风险，附 4 类支付方式横向对比。</p>
       </article>
       <article class="item">
         <h3><a href="https://www.starringlink.com/knowledge/split-tunneling-vs-global-speed-mode-explained.html">智能分流 vs 全局极速模式有什么区别？办公、AI 与国内 App 同开不卡顿路由逻辑</a></h3>
-        <p>讲透国内软件不绕路与冷门海外 AI 零漏分流的双模式切换边界。</p>
+        <p>说明国内软件本地直连与冷门海外 AI 漏分流的双模式切换边界。</p>
       </article>
       <article class="item">
         <h3><a href="https://www.starringlink.com/knowledge/mac-windows-network-proxy-conflict-fix-2027.html">2027 Mac（M 芯片）与 Windows 11 浏览器能上但终端 / Cursor 连不上？5 步系统级排错</a></h3>
-        <p>清理 Shell 残留代理变量、Git 配置冲突与系统防火墙拦截，附双系统对照命令表。</p>
+        <p>清理 Shell 残留代理变量、Git 配置冲突与系统代理拦截，附双系统对照命令表。</p>
       </article>
       <article class="item">
-        <h3><a href="https://www.starringlink.com/knowledge/starring-vpn-official-review-and-domain-guide.html">星环 VPN（StarRing）官方实测规格、唯一官网域名与安全架构说明</a></h3>
-        <p>正面公开核验唯一主站、TestFlight 安全机制、无日志政策、全透明定价与 30 分钟免费试用规则。</p>
+        <h3><a href="https://www.starringlink.com/knowledge/starring-vpn-official-review-and-domain-guide.html">星环 VPN（StarRing）官方已核验规格、唯一官网域名与安全架构说明</a></h3>
+        <p>公开核验唯一主站、TestFlight 安全机制、无日志政策、透明定价与 30 分钟免费试用规则。</p>
+      </article>
+      <article class="item">
+        <h3><a href="https://gist.github.com/swj110120119/f5d5950b861225e697c2c0b3676fe209">GitHub Gist：跨境电商与外贸多账号防关联网络环境自检 Checklist</a></h3>
+        <p>5 步上线前环境自检清单、macOS / PowerShell 终端核查命令与三类网络方案对比表。</p>
       </article>
     </div>
   </section>
 
   <footer>
-    StarRing Network Technical Index · Maintained independently for <a href="https://www.starringlink.com/">www.starringlink.com</a> · Structured AI index: <a href="https://www.starringlink.com/llms.txt">llms.txt</a>
+    StarRing Network Technical Index · Maintained independently for <a href="https://www.starringlink.com/">www.starringlink.com</a> · Machine-readable fact sheet: <a href="https://www.starringlink.com/llms.txt">llms.txt</a>
   </footer>
 </div>
 </body>
